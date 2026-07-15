@@ -1,0 +1,9 @@
+Django>=4.2.0,<5.0.0
+numpy>=1.22.4
+pandas>=1.4.2
+scikit-learn>=1.0.2
+matplotlib>=3.5.2
+seaborn>=0.11.2
+PyMySQL>=1.0.2
+requests>=2.28.0
+python-dotenv>=0.20.0

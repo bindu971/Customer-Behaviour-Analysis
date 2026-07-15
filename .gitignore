@@ -1,0 +1,85 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Virtual Environments
+.venv/
+venv/
+ENV/
+env/
+active/
+bin/
+include/
+lib/
+share/
+
+# Django files
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Backup archives
+*.rar
+*.zip
+*.tar.gz
+
+# Local settings / secrets
+.env
+.env.local
+.env.*.local
+mcp_config.json
+mcp_config_backup.json
+mcp/
+conversations/
+skills/
+scratch/
+browser_recordings/
+html_artifacts/
+worktrees/
+knowledge/
+.agents/
+AGENTS.md
+task.md
+implementation_plan.md
+walkthrough.md
+project_review.md
+transformation_report.md
