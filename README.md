@@ -314,17 +314,6 @@ This project demonstrates how web applications can integrate data mining techniq
 ---
 
 ## 👤 16. Author
-- **Name**: *Your Name*
-- **Email**: *your.email@example.com*
-- **LinkedIn**: [linkedin.com/in/yourprofile](https://linkedin.com/)
-- **GitHub**: [github.com/your-username](https://github.com/)
-
----
-
-## 📄 17. License
-This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
-
----
-
-## 🤝 18. Support
-If this project helped you understand data mining integrations or Django web developments, please ⭐ this repository!
+- **Name**: *Himabindu*
+- **Email**: *velpulabindu82@gmail.com*
+- **LinkedIn**: https://www.linkedin.com/in/himabindu-velpula-500787294/
